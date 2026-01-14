@@ -1,0 +1,253 @@
+ .dashboard-wrapper {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+  height: 70px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a73e8;
+  letter-spacing: -0.5px;
+}
+
+.nav-links span {
+  margin-left: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #5f6368;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.nav-links span:hover {
+  color: #1a73e8;
+}
+
+.nav-links span.active {
+  color: #1a73e8;
+  font-weight: 700;
+  position: relative;
+}
+
+.nav-links span.active::after {
+  content: '';
+  position: absolute;
+  bottom: -24px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #1a73e8;
+  border-radius: 3px 3px 0 0;
+}
+
+.profile-banner {
+  background: linear-gradient(135deg, #28c426 0%, #0d47a1 100%);
+  padding: 5px 100px;
+  color: white;
+  border-bottom: 5px solid #ffca28; 
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 5px solid rgba(255, 255, 255, 0.2);
+  background-color: #fff;
+  padding: 1px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.user-details h1 {
+  margin: 0 0 8px 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.user-details p {
+  margin: 5px 0;
+  font-size: 16px;
+  opacity: 0.9;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.main-content {
+  display: flex;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  gap: 40px;
+}
+
+.sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  position: sticky; 
+  top: 90px;       
+  z-index: 100;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.sidebar li {
+  padding: 18px 25px;
+  color: #3c4043;
+  font-size: 15px;
+  font-weight: 500;
+  border-bottom: 1px solid #f1f3f4;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar li.active {
+  background-color: #e8f0fe;
+  color: #1a73e8;
+  border-left: 5px solid #1a73e8;
+}
+
+.sidebar li:hover:not(.active) {
+  background-color: #f8f9fa;
+  padding-left: 30px;
+}
+
+.exam-section {
+  flex-grow: 1;
+}
+
+.table-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.table-header {
+  background-color: #ffffff;
+  color: #202124;
+  padding: 20px 25px;
+  font-size: 20px;
+  font-weight: 700;
+  border-bottom: 2px solid #f1f3f4;
+}
+
+.exam-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.exam-table th {
+  background-color: #f8f9fa;
+  padding: 16px 25px;
+  text-align: left;
+  font-size: 13px;
+  color: #70757a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.exam-table td {
+  padding: 20px 25px;
+  border-bottom: 1px solid #f1f3f4;
+  font-size: 15px;
+  color: #3c4043;
+  font-weight: 500;
+}
+
+.take-test-btn {
+  background: #1a73e8;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 4px 6px rgba(26, 115, 232, 0.2);
+  transition: all 0.2s;
+}
+
+.take-test-btn:hover:not(:disabled) {
+  background: #1765cc;
+  box-shadow: 0 6px 12px rgba(26, 115, 232, 0.3);
+  transform: translateY(-1px);
+}
+
+.take-test-btn:active {
+  transform: translateY(0);
+}
+
+.take-test-btn:disabled {
+  background-color: #bdc1c6;
+  box-shadow: none;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+@media (max-width: 1000px) {
+  .sidebar { width: 100%; }
+  .profile-banner { padding: 15px; }
+}
+
+.sidebar ul li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px ;
+  cursor: pointer;
+}
+
+.sidebar ul li svg {
+  stroke-width: 2;
+} 
+
+.main-content {
+  display: flex;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  gap: 40px;
+  /* 👇 YE LINE ADD KARO - SABSE ZAROORI HAI */
+  align-items: flex-start; 
+}
+
+
+
+
+
+
+
+

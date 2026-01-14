@@ -1,0 +1,123 @@
+/* MODAL OVERLAY - Thoda light blur taaki heavy na lage */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 15px;
+}
+
+/* MODAL CONTENT - Width aur Padding kam kar di */
+.modal-content {
+  background: #ffffff;
+  width: 95%;
+  max-width: 450px; /* 600px se ghata kar 450px kar di */
+  padding: 30px;    /* 40px se ghata kar 25px kar di */
+  border-radius: 20px;
+  position: relative;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* CLOSE BUTTON - Chota aur elegant */
+.close-modal {
+  position: absolute;
+  top: 15px; right: 15px;
+  background: #f1f5f9;
+  border: none;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* HEADER - Sizes compact kar diye */
+.reg-header h2 { 
+  color: #0f172a; 
+  font-size: 20px; /* Size 26px se 20px kiya */
+  font-weight: 700; 
+  margin-bottom: 4px;
+}
+.reg-header p { color: #64748b; font-size: 13px; margin-bottom: 15px; }
+
+/* INPUTS - Row height kam ki */
+.input-group-row { 
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 12px; 
+  margin-bottom: 15px; 
+}
+.input-group-row input { 
+  padding: 10px 14px; 
+  border: 1px solid #e2e8f0; 
+  border-radius: 10px; 
+  font-size: 14px; 
+  background: #f8fafc;
+}
+
+.rules-box {
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #f1f5f9;
+  margin-bottom: 15px;
+  max-height: 200px; 
+  overflow-y: auto;
+}
+.rules-box h4 { color: #334155; font-size: 14px; margin-bottom: 8px; }
+.rules-box ul li { 
+  font-size: 12px;
+  margin-bottom: 6px; 
+}
+
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #475569;
+}
+.checkbox-container input {
+  width: 16px;
+  height: 16px;
+}
+
+.confirm-btn {
+  width: 100%;
+  padding: 12px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.confirm-btn:hover:not(.disabled-btn) { 
+  background: #4f46e5; 
+  transform: scale(0.98); 
+}
+
+.disabled-btn {
+  background: #cbd5e1 !important;
+  cursor: not-allowed !important;
+  box-shadow: none !important;
+}
